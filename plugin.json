@@ -1,0 +1,17 @@
+{
+  "name": "fnt-vn-taxcode-mst-lookup-validate",
+  "displayName": "Kiểm tra định dạng và tra cứu thông tin Mã số thuế doanh nghiệp tự động",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fnt-vn-taxcode-mst-lookup-validate",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Kiểm tra định dạng và tra cứu thông tin Mã số thuế doanh nghiệp tự động - Xây dựng bộ kiểm tra tính hợp lệ Mã số thuế (MST) doanh nghiệp Việt Nam theo thuật | AI Skill Fintech Việt Nam",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fnt-vn-taxcode-mst-lookup-validate cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fnt-vn-taxcode-mst-lookup-validate"
+  ]
+}
